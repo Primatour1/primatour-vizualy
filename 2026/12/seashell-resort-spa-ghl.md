@@ -1,0 +1,9 @@
+# Denný výber – 8. 12. 2026, ranný beh (8:20)
+
+- Newslettre od 7. 12. 15:00: 2 (DERTOUR SK 15:23 – vianočná zľava pre českých predajcov, provízna podpora, len CZK → technické, vyradené; SATUR 17:19 – „Turecký týždeň“ 7.–14. 12. 2026, zľava 100 € na objednávku pre min. 2 osoby, 12 hotelov, bez cien/termínov/odletiska)
+- Vybrané: Seashell Resort & Spa***** Side – Evrenseki (CK SATUR, newsletter 7. 12. 17:19), šablóna ticha_ponuka_vyhoda (−100 € na objednávku, rezervácia 7.–14. 12. 2026, min. 2 osoby). Cena/termín/odletisko v texte nie sú – satur.sk z cloudu neodpovedá (client error), primatour.sk vyhľadávanie je JS-only, hotel sa nenašiel.
+  - Overenie: alltours 5,8/6, 99 % zo 6 787; Check24 9,1/10, 95 % z 1 757 (Top Hotel Award 2026); nix-wie-weg 95 % z 756 (známka 1,5); TripAdvisor 4,3/5 z 338 → ODPORÚČAME. Priamo pri pláži Evrenseki, centrum Side cca 8 km (minibus). Výhrady: tesné vonkajšie sedenie pri jedle, opotrebovaný nábytok v reštauráciách (Check24), jedna recenzia TA 7/2026 o nepríjemnom správaní personálu bistra.
+  - Fotky: server ptserver vrátil „HTTP Error 404: Not Found“ (rovnako od 13. 11.) – len vizuál 2026/12/seashell-resort-spa.png
+  - GHL (in_review, approver Martina, zverejnenie st 9. 12. 2026 18:00 Bratislava = 17:00 UTC): Facebook 6b17b115ff159d71540523cb, Instagram 6b17b129896b9eb03336cfa3
+- Vyradené/neoverené: Arnor De Luxe Hotel & Spa (alltours 5,2/6, 90 % z 1 866; Check24 8,0, 76 % z 489; nix-wie-weg 74 %; TA 4,5 z 2 349; pláž 800–1 200 m so shuttlom → S VÝHRADOU, nedávame); ostatných 10 hotelov zo zoznamu (Seashell Vega, Arcanus Sorgun, Miracle, Side Star Resort/Elegance, Bayou Acanthus, Seven Seas Kaila Bay, Miramare Beach/Queen, VOX Maris) neoverené (čas).
+- Kandidáti na karusel: Seashell Resort & Spa (ak Martina potvrdí cenu/odletisko zo satur.sk), Arcanus Hotels Sorgun (treba overiť hodnotenie).
